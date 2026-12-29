@@ -104,6 +104,8 @@
   /* about */
   .about-inner{display:grid;grid-template-columns:300px 1fr;gap:56px;align-items:start}
   .photo{aspect-ratio:4/5;background:var(--tint);border:1px solid var(--line);border-radius:10px;display:flex;align-items:center;justify-content:center;color:var(--ink-soft);font-size:14px;text-align:center;padding:20px}
+  .photo img{width:100%;height:100%;object-fit:cover;border-radius:10px;display:block}
+  .photo:has(img){padding:0;border:0}
   .about h2{font-size:clamp(30px,3.6vw,40px);margin:12px 0 20px}
   .about p{color:var(--ink-soft);margin-bottom:16px}
   .tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
@@ -254,7 +256,7 @@
   <!-- ABOUT -->
   <section id="about" class="about">
     <div class="wrap about-inner">
-      <div class="photo">[Your headshot here]</div>
+      <div class="photo"><img src="Emily_Brown.jpg" alt="Emily Brown, analytics and consent consultant"></div>
       <div>
         <div class="eyebrow">About</div>
         <h2>Hi, I'm Emily.</h2>
