@@ -52,6 +52,9 @@
   /* hero */
   .hero{padding:96px 0 32px}
   #services{padding-top:56px}
+  .hero-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:56px;align-items:center}
+  .hero-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px;display:block;box-shadow:0 18px 40px rgba(20,33,61,.15)}
+  .proof{grid-column:1/-1}
   .hero h1{font-size:clamp(38px,5.4vw,62px);max-width:820px;margin:16px 0 24px}
   .hero h1 em{font-style:normal;color:var(--accent)}
   .hero p.lead{font-size:20px;color:var(--ink-soft);max-width:640px;margin-bottom:36px}
@@ -121,6 +124,8 @@
     .about-inner{grid-template-columns:1fr;gap:36px}
     .photo{max-width:260px}
     .hero{padding:64px 0 56px}
+    .hero-grid{grid-template-columns:1fr;gap:36px}
+    .hero-photo{max-width:320px}
     section{padding:64px 0}
   }
   @media (max-width:700px){
@@ -138,7 +143,7 @@
       <ul class="links">
         <li><a href="#services">Services</a></li>
         <li><a href="#about">About</a></li>
-        <li><a href="">Resume</a></li>
+        <li><a href="resume.html">Resume</a></li>
         <li><a href="#contact" class="btn">Book a call</a></li>
       </ul>
     </nav>
@@ -148,14 +153,17 @@
 <main>
   <!-- HERO -->
   <section class="hero">
-    <div class="wrap">
-      <div class="eyebrow">Analytics and consent for marketing teams</div>
-     
-      <p class="lead">I set up and fix GA4, Google Tag Manager, consent mode and reporting, with experience in regulated industries including insurance and healthcare.</p>
-      <div class="cta-row">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <div class="eyebrow">Analytics and consent for marketing teams</div>
+        <h1>Accurate tracking. Clean tags. <em>Consent that works.</em></h1>
+        <p class="lead">I set up and fix GA4, Google Tag Manager, consent mode and reporting, with experience in regulated industries including insurance and healthcare.</p>
+        <div class="cta-row">
         <a href="#contact" class="btn">Book a free 30-minute call</a>
         <a href="#services" class="btn ghost">See services</a>
       </div>
+      </div>
+      <div class="hero-photo"><img src="Emily_Brown.png" alt="Emily Brown"></div>
       <div class="proof">
         <div><strong>13 years</strong>in corporate digital marketing</div>
         <div><strong>Regulated</strong>insurance &amp; healthcare experience</div>
@@ -242,7 +250,7 @@
   <!-- ABOUT -->
   <section id="about" class="about">
     <div class="wrap about-inner">
-      <div class="photo"><img src="Emily_Brown.png" alt="Emily Brown, analytics and consent consultant"></div>
+      <div class="photo"><img src="emily_about.jpg" alt="Emily Brown on a bridge in Florence"></div>
       <div>
         <div class="eyebrow">About</div>
         <h2>Hi, I'm Emily.</h2>
